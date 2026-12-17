@@ -1,0 +1,13 @@
+{
+  "name": "ms-td-03-halla",
+  "private": true,
+  "description": "TD-03 Halla Studio. Static site; the build copies GSAP, Lenis, Matter.js and the fonts from npm so the deploy carries only our own files.",
+  "scripts": { "build": "node build.mjs" },
+  "dependencies": {
+    "gsap": "3.13.0",
+    "lenis": "1.3.4",
+    "matter-js": "0.20.0",
+    "@fontsource/dm-serif-display": "5.3.1",
+    "@fontsource-variable/space-grotesk": "5.3.1"
+  }
+}
